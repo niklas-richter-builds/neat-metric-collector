@@ -1,0 +1,13 @@
+# niklas-richter-builds local ignores (1b1242)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.coverage
+coverage.xml
+*.log
